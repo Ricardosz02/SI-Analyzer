@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SI-Analyzer</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+    <div class="dashboard-container">
+        <nav class="sidebar">
+            <h2>SI-Analyzer</h2>
+            <ul id="tool-menu">
+                <li data-tool="solid_analyzer" class="active">Analizator SOLID</li>
+                <li data-tool="test_generator">Generator Testów</li>
+                <li data-tool="code_reviewer">Recenzent Kodu</li>
+                <li data-tool="coverage_assistant">Analizator Pokrycia</li>
+            </ul>
+        </nav>
+
+        <main class="main-content">
+            <header>
+                <h1 id="current-tool-title">Analizator Zasad SOLID</h1>
+            </header>
+
+            <section class="input-section">
+                <textarea id="user-input" placeholder="Wklej poniżej kod źródłowy..."></textarea>
+                <button id="analyze-btn">PRZEPROWADŹ ANALIZĘ</button>
+            </section>
+
+            <section class="output-section">
+                <h3>WYNIKI ANALIZY:</h3>
+                <div id="result-box">
+                    <p class="placeholder-text">Wyniki pojawią się tutaj po zakończeniu analizy...</p>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <script src="{{ url_for('static', filename='js/main.js') }}"></script>
+</body>
+</html>
